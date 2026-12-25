@@ -4,7 +4,6 @@
 
   <url>
     <loc>https://ismadrive.fr/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://ismadrive.fr/"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
