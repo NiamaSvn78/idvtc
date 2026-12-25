@@ -26,7 +26,7 @@ h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.5rem,2.5vw,2rem);fon
 .dest-label{font-size:.72rem;color:var(--text);font-weight:500;margin-bottom:.25rem}
 .dest-km{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:.4rem}
 .dest-value{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--gold)}
-footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+footer{padding:2rem 5vw 6rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
 .foot-logo{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--gold);letter-spacing:.12em}
 .foot-links{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem}
 .foot-links a{color:var(--muted);text-decoration:none;font-size:.75rem;transition:color .2s}
@@ -42,5 +42,4 @@ h1{font-size:clamp(1.65rem,7vw,2.6rem)}
 nav{height:58px}
 .dest-grid,.tarif-grid{grid-template-columns:1fr}
 .dest-cell,.tarif-cell{padding:1.1rem 1.2rem}
-footer{padding-bottom:6rem}
 }
