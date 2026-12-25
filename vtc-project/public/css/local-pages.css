@@ -26,9 +26,9 @@ h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.5rem,2.5vw,2rem);fon
 .dest-label{font-size:.72rem;color:var(--text);font-weight:500;margin-bottom:.25rem}
 .dest-km{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:.4rem}
 .dest-value{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--gold)}
-footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+footer{padding:2rem 5vw 6rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
 .foot-logo{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--gold);letter-spacing:.12em}
-.foot-links{display:flex;gap:1.5rem}
+.foot-links{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem}
 .foot-links a{color:var(--muted);text-decoration:none;font-size:.75rem;transition:color .2s}
 .foot-links a:hover{color:var(--gold)}
 .wa-btn{position:fixed;bottom:1.8rem;right:1.8rem;z-index:999;display:flex;align-items:center;gap:.55rem;background:#25d366;color:#fff;text-decoration:none;padding:.7rem 1.2rem .7rem .9rem;border-radius:50px;font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:500;letter-spacing:.04em;box-shadow:0 4px 20px rgba(37,211,102,.35);transition:all .25s}
